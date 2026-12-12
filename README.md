@@ -1,14 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:155e75&height=240&section=header&text=Zoha%20Abrar&fontSize=68&fontColor=ffffff&animation=fadeIn&desc=Python%20%C2%B7%20Machine%20Learning%20%C2%B7%20Geospatial%20Data&descSize=20&descAlignY=70" />
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:1e1b4b,100:083344&height=240&section=header&text=Zoha%20Abrar&fontSize=68&fontColor=ffffff&animation=fadeIn&desc=Python%20%C2%B7%20Machine%20Learning%20%C2%B7%20Geospatial%20Data&descSize=20&descAlignY=70" />
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&lines=BSCS+2026+%C2%B7+Virtual+University+of+Pakistan+%C2%B7+CGPA+3.69%2F4.00;I+publish+the+method%2C+the+data%2C+and+the+limitations;85.0%25+MedFlow-XAI+%C2%B7+270.7+km%C2%B2+flood+mapping" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=67E8F9&center=true&vCenter=true&width=760&lines=BSCS+2026+%C2%B7+Virtual+University+of+Pakistan+%C2%B7+CGPA+3.69%2F4.00;I+publish+the+method%2C+the+data%2C+and+the+limitations;85.0%25+MedFlow-XAI+%C2%B7+270.7+km%C2%B2+flood+mapping" alt="Typing animation" />
 </p>
-
 <p align="center">
 <a href="https://zoha257.github.io"><img src="https://img.shields.io/badge/Portfolio-zoha257.github.io-4c1d95?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/Zoha257"><img src="https://img.shields.io/badge/GitHub-Zoha257-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
-
 <h2>🚀 Featured Projects</h2>
 
 <table>

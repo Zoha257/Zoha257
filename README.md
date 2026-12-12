@@ -45,7 +45,5 @@
 <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,postgres,mysql,git,php,js,html,css,wordpress&theme=dark" alt="Tech skills" />
 </p>
 
-<h2>🎯 Currently</h2>
-<p>Applying for fully funded master's programmes in geospatial technologies and data science. Open to junior Python / data / AI roles and collaboration.</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:155e75,50:312e81,100:0f172a&height=130&section=footer" />
